@@ -1,6 +1,7 @@
 print ("hello")
 print ("rahmat")
+nama = "rahmat"
 
+print (nama)
 
-
-#ngentot
+#jailbreak
