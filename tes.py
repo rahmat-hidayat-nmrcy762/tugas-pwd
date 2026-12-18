@@ -5,3 +5,5 @@ nama = "rahmat"
 print (nama)
 
 #jailbreak
+
+print ("rahmat")
